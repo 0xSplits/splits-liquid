@@ -10,5 +10,5 @@ This design gives ~control of the split to the recipients themselves, allowing t
 
 ## Notes
 
-1. `LiquidSplitFactory.sol` powers liquid splits offered at app.0xsplits.xyz
+1. `LiquidSplitFactory.sol` creates liquid splits (see the [docs](https://github.com/0xSplits/protocol/blob/main/docs/liquid-split.md))
 2. To add to your own project, fork our [Liquid Splits template](https://github.com/0xSplits/splits-liquid-template) & inherit `LiquidSplit.sol`
